@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DII Student Support</title>
+<meta name="description" content="Help and contact for the DII Student app.">
+<!-- No external fonts, scripts or images: this page makes no requests of its own. -->
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --ink: #14181f;
+    --muted: #5b6472;
+    --line: #e4e7ec;
+    --panel: #f5f6f8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1115;
+      --ink: #eceef2;
+      --muted: #a3aab6;
+      --line: #2a2e36;
+      --panel: #181b21;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 32px; line-height: 1.2; letter-spacing: -0.5px; margin: 0 0 6px; }
+  .meta { color: var(--muted); font-size: 15px; margin: 0 0 32px; }
+  h2 { font-size: 20px; line-height: 1.3; margin: 36px 0 8px; }
+  p { margin: 0 0 12px; }
+  b { font-weight: 600; }
+  a { color: inherit; text-underline-offset: 2px; }
+  .contact {
+    background: var(--panel);
+    border-radius: 12px;
+    padding: 18px 20px;
+    margin-top: 40px;
+  }
+  .contact h2 { margin-top: 0; font-size: 17px; }
+  .contact p:last-child { margin-bottom: 0; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>DII Student Support</h1>
+  <p class="meta">Help for the DII Student app</p>
+
+  <p>DII Student is the app for students of Dushanbe Innovation Institute (DII): your schedule, grades, attendance, class reminders and home-screen widgets.</p>
+
+  <h2>I can’t log in</h2>
+  <p>Use your DII student code and your portal password. Forgot the password? Reset it on <a href="https://portal.dii.tj">portal.dii.tj</a>. Each account can be signed in on one device at a time.</p>
+
+  <h2>A grade, absence or class looks wrong</h2>
+  <p>The app shows what the DII portal has. Ask your teacher or the DII office to correct it; the app updates on the next refresh.</p>
+
+  <h2>I don’t get notifications</h2>
+  <p>In the app, open Profile → Notification settings and check the alerts you want. On your iPhone, open Settings → Notifications → DII Student and allow notifications.</p>
+
+  <h2>The widget is empty</h2>
+  <p>Open the app once, so it can load your schedule. If you logged out, log in again.</p>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>Write to <a href="mailto:240023002@dii.tj">240023002@dii.tj</a>. Tell us your phone model and what happened; never send your password.</p>
+  </section>
+
+  <footer>DII Student · <a href="privacy/">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
